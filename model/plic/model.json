@@ -5,9 +5,8 @@
     "description": {
         "content": "Platform-Local Interrrupt Controller (PLIC) Device Model.\nSee https://github.com/riscv/riscv-plic-spec."
     },
-    "addressables": [
-        {
-            "name": "registers",
+    "addressables": {
+        "registers": {
             "offset": "0",
             "size": "64M",
             "default": {
@@ -109,25 +108,22 @@
                 }
             }
         }
-    ],
-    "parameters": [
-        {
-            "name": "maximum_priority",
+    },
+    "parameters": {
+        "maximum_priority": {
             "stage": "compile",
             "class": "uint32",
             "value": "$MAXIMUM_PRIORITY"
         },
-        {
-            "name": "maximum_context",
+        "maximum_context": {
             "stage": "compile",
             "class": "uint32",
             "value": "$CONTEXTS - 1"
         },
-        {
-            "name": "interrupt_pending_writable",
+        "interrupt_pending_writable": {
             "stage": "compile",
             "class": "uint32",
             "value": "$INTERRUPT_PENDING_WRITABLE"
         }
-    ]
+    }
 }

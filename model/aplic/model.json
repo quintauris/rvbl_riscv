@@ -5,9 +5,8 @@
     "description": {
         "content": "Advanced Platform-Local Interrrupt Controller (APLIC) Device Model.\nSee https://riscv.atlassian.net/wiki/spaces/HOME/pages/806289428/RISC-V+Advanced+Interrupt+Architecture."
     },
-    "addressables": [
-        {
-            "name": "registers",
+    "addressables": {
+        "registers": {
             "offset": "0",
             "size": "16K",
             "default": {
@@ -295,8 +294,7 @@
                 }
             }
         },
-        {
-            "name": "interrupt_delivery_control",
+        "interrupt_delivery_control": {
             "offset": "16K",
             "size": "$HART_COUNT * 32",
             "default": {
@@ -397,5 +395,5 @@
                 }
             }
         }
-    ]
+    }
 }

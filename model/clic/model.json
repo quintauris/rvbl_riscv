@@ -5,9 +5,8 @@
     "description": {
         "content": "Core-Local Interrrupt Controller (CLIC) Device Model.\nSee https://riscv.atlassian.net/wiki/spaces/HOME/pages/16154646/Fast+Interrupts+TG."
     },
-    "addressables": [
-        {
-            "name": "control_status_registers",
+    "addressables": {
+        "control_status_registers": {
             "offset": "0",
             "size": "64K",
             "default": {
@@ -21,8 +20,7 @@
                 }
             }
         },
-        {
-            "name": "registers",
+        "registers": {
             "offset": "0",
             "size": "64M",
             "default": {
@@ -146,13 +144,12 @@
                 }
             }
         }
-    ],
-    "parameters": [
-        {
-            "name": "interrupt_inputs",
+    },
+    "parameters": {
+        "interrupt_inputs": {
             "stage": "compile",
             "class": "uint32",
             "value": "$INTERRUPT_INPUTS"
         }
-    ]
+    }
 }
