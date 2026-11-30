@@ -80,8 +80,9 @@
                         }
                     },
                     "indexing": {
-                        "dimensions": {
-                            "dim0": {
+                        "dimensions": [
+                            {
+                                "name": "dim0",
                                 "ranges": [
                                     {
                                         "lower": "1",
@@ -89,7 +90,7 @@
                                     }
                                 ]
                             }
-                        }
+                        ]
                     }
                 },
                 "mmsiaddrcfg": {
@@ -160,8 +161,9 @@
                     "offset": "0x1C00",
                     "width": 32,
                     "indexing": {
-                        "dimensions": {
-                            "dim0": {
+                        "dimensions": [
+                            {
+                                "name": "dim0",
                                 "ranges": [
                                     {
                                         "lower": "0",
@@ -169,7 +171,7 @@
                                     }
                                 ]
                             }
-                        }
+                        ]
                     }
                 },
                 "setipnum": {
@@ -180,8 +182,9 @@
                     "offset": "0x1D00",
                     "width": 32,
                     "indexing": {
-                        "dimensions": {
-                            "dim0": {
+                        "dimensions": [
+                            {
+                                "name": "dim0",
                                 "ranges": [
                                     {
                                         "lower": "0",
@@ -189,7 +192,7 @@
                                     }
                                 ]
                             }
-                        }
+                        ]
                     }
                 },
                 "clripnum": {
@@ -200,8 +203,9 @@
                     "offset": "0x1E00",
                     "width": 32,
                     "indexing": {
-                        "dimensions": {
-                            "dim0": {
+                        "dimensions": [
+                            {
+                                "name": "dim0",
                                 "ranges": [
                                     {
                                         "lower": "0",
@@ -209,7 +213,7 @@
                                     }
                                 ]
                             }
-                        }
+                        ]
                     }
                 },
                 "setienum": {
@@ -220,8 +224,9 @@
                     "offset": "0x1F00",
                     "width": 32,
                     "indexing": {
-                        "dimensions": {
-                            "dim0": {
+                        "dimensions": [
+                            {
+                                "name": "dim0",
                                 "ranges": [
                                     {
                                         "lower": "0",
@@ -229,7 +234,7 @@
                                     }
                                 ]
                             }
-                        }
+                        ]
                     }
                 },
                 "clrienum": {
@@ -275,8 +280,9 @@
                         }
                     },
                     "indexing": {
-                        "dimensions": {
-                            "dim0": {
+                        "dimensions": [
+                            {
+                                "name": "dim0",
                                 "ranges": [
                                     {
                                         "lower": "1",
@@ -284,7 +290,7 @@
                                     }
                                 ]
                             }
-                        }
+                        ]
                     }
                 }
             }
@@ -303,8 +309,9 @@
                     "offset": "0x0",
                     "width": 32,
                     "indexing": {
-                        "dimensions": {
-                            "dim0": {
+                        "dimensions": [
+                            {
+                                "name": "dim0",
                                 "stride": "32",
                                 "ranges": [
                                     {
@@ -313,15 +320,16 @@
                                     }
                                 ]
                             }
-                        }
+                        ]
                     }
                 },
                 "iforce": {
                     "offset": "0x0004",
                     "width": 32,
                     "indexing": {
-                        "dimensions": {
-                            "dim0": {
+                        "dimensions": [
+                            {
+                                "name": "dim0",
                                 "stride": "32",
                                 "ranges": [
                                     {
@@ -330,15 +338,16 @@
                                     }
                                 ]
                             }
-                        }
+                        ]
                     }
                 },
                 "ithreshold": {
                     "offset": "0x0008",
                     "width": 32,
                     "indexing": {
-                        "dimensions": {
-                            "dim0": {
+                        "dimensions": [
+                            {
+                                "name": "dim0",
                                 "stride": "32",
                                 "ranges": [
                                     {
@@ -347,15 +356,16 @@
                                     }
                                 ]
                             }
-                        }
+                        ]
                     }
                 },
                 "topi": {
                     "offset": "0x0018",
                     "width": 32,
                     "indexing": {
-                        "dimensions": {
-                            "dim0": {
+                        "dimensions": [
+                            {
+                                "name": "dim0",
                                 "stride": "32",
                                 "ranges": [
                                     {
@@ -364,15 +374,16 @@
                                     }
                                 ]
                             }
-                        }
+                        ]
                     }
                 },
                 "claimi": {
                     "offset": "0x001C",
                     "width": 32,
                     "indexing": {
-                        "dimensions": {
-                            "dim0": {
+                        "dimensions": [
+                            {
+                                "name": "dim0",
                                 "stride": "32",
                                 "ranges": [
                                     {
@@ -381,7 +392,7 @@
                                     }
                                 ]
                             }
-                        }
+                        ]
                     }
                 }
             }

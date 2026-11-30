@@ -79,8 +79,9 @@
                     "offset": "0x1000",
                     "width": 32,
                     "indexing": {
-                        "dimensions": {
-                            "dim0": {
+                        "dimensions": [
+                            {
+                                "name": "dim0",
                                 "ranges": [
                                     {
                                         "lower": "0",
@@ -89,7 +90,7 @@
                                 ],
                                 "stride": "4"
                             }
-                        }
+                        ]
                     },
                     "fields": {
                         "ip": {

@@ -20,8 +20,9 @@
                     "width": 32,
                     "offset": "0x0",
                     "indexing": {
-                        "dimensions": {
-                            "dim0": {
+                        "dimensions": [
+                            {
+                                "name": "dim0",
                                 "ranges": [
                                     {
                                         "lower": "0",
@@ -30,15 +31,16 @@
                                 ],
                                 "stride": "$PAGE_SIZE"
                             }
-                        }
+                        ]
                     }
                 },
                 "mseteipnum_be": {
                     "width": 32,
                     "offset": "0x0004",
                     "indexing": {
-                        "dimensions": {
-                            "dim0": {
+                        "dimensions": [
+                            {
+                                "name": "dim0",
                                 "ranges": [
                                     {
                                         "lower": "0",
@@ -47,7 +49,7 @@
                                 ],
                                 "stride": "$PAGE_SIZE"
                             }
-                        }
+                        ]
                     }
                 }
             }
@@ -66,8 +68,9 @@
                     "width": 32,
                     "offset": "0x0",
                     "indexing": {
-                        "dimensions": {
-                            "dim0": {
+                        "dimensions": [
+                            {
+                                "name": "dim0",
                                 "ranges": [
                                     {
                                         "lower": "0",
@@ -76,15 +79,16 @@
                                 ],
                                 "stride": "$PAGE_SIZE"
                             }
-                        }
+                        ]
                     }
                 },
                 "sseteipnum_be": {
                     "width": 32,
                     "offset": "0x0004",
                     "indexing": {
-                        "dimensions": {
-                            "dim0": {
+                        "dimensions": [
+                            {
+                                "name": "dim0",
                                 "ranges": [
                                     {
                                         "lower": "0",
@@ -93,7 +97,7 @@
                                 ],
                                 "stride": "$PAGE_SIZE"
                             }
-                        }
+                        ]
                     }
                 }
             }
