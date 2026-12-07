@@ -16,10 +16,12 @@
     },
     "addressables": {
         "privileged": {
-            "instance_of": "privileged"
+            "instance_of": "privileged",
+            "addressable": {}
         },
         "privileged_32": {
-            "instance_of": "privileged_32"
+            "instance_of": "privileged_32",
+            "addressable": {}
         }
     }
 }
