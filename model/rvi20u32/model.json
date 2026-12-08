@@ -8,10 +8,10 @@
     "word_size": 32,
     "declarations": {
         "privileged": {
-            "file": "riscv/model/privileged/model.json"
+            "import": "riscv/model/privileged/model.json"
         },
         "privileged_32": {
-            "file": "riscv/model/privileged/model_32.json"
+            "import": "riscv/model/privileged/model_32.json"
         }
     },
     "addressables": {
