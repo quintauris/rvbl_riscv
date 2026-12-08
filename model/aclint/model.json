@@ -7,7 +7,7 @@
     },
     "addressables": {
         "mtimer_time": {
-            "offset": "$MTIMER_TIME_OFFSET",
+            "offset": "${MTIMER_TIME_OFFSET}",
             "size": "8",
             "default": {
                 "register": {
@@ -22,8 +22,8 @@
             }
         },
         "mtimer_compare": {
-            "offset": "$MTIMER_COMPARE_OFFSET",
-            "size": "8 * $HART_COUNT",
+            "offset": "${MTIMER_COMPARE_OFFSET}",
+            "size": "8 * ${HART_COUNT}",
             "default": {
                 "register": {
                     "class": "memory_mapped"
@@ -40,7 +40,7 @@
                                 "ranges": [
                                     {
                                         "lower": "0",
-                                        "upper": "$HART_COUNT - 1"
+                                        "upper": "${HART_COUNT} - 1"
                                     }
                                 ]
                             }
@@ -50,7 +50,7 @@
             }
         },
         "machine_interrupt": {
-            "offset": "$MSWI_MSIP_OFFSET",
+            "offset": "${MSWI_MSIP_OFFSET}",
             "size": "4 * ${HART_COUNT}",
             "default": {
                 "register": {
@@ -68,7 +68,7 @@
                                 "ranges": [
                                     {
                                         "lower": "0",
-                                        "upper": "$HART_COUNT - 1"
+                                        "upper": "${HART_COUNT} - 1"
                                     }
                                 ]
                             }
@@ -78,7 +78,7 @@
             }
         },
         "supervisor_interrupt": {
-            "offset": "$SSWI_SETSSIP_OFFSET",
+            "offset": "${SSWI_SETSSIP_OFFSET}",
             "size": "4 * ${HART_COUNT}",
             "default": {
                 "register": {
@@ -96,7 +96,7 @@
                                 "ranges": [
                                     {
                                         "lower": "0",
-                                        "upper": "$HART_COUNT - 1"
+                                        "upper": "${HART_COUNT} - 1"
                                     }
                                 ]
                             }
@@ -110,7 +110,7 @@
         "hart_count": {
             "stage": "compile",
             "class": "uint32",
-            "value": "$HART_COUNT"
+            "value": "${HART_COUNT}"
         }
     }
 }

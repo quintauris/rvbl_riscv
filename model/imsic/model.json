@@ -7,8 +7,8 @@
     },
     "addressables": {
         "machine_files": {
-            "offset": "$MACHINE_FILES_BASE",
-            "size": "$HART_COUNT * $PAGE_SIZE",
+            "offset": "${MACHINE_FILES_BASE}",
+            "size": "${HART_COUNT} * ${PAGE_SIZE}",
             "default": {
                 "register": {
                     "class": "memory_mapped"
@@ -25,10 +25,10 @@
                                 "ranges": [
                                     {
                                         "lower": "0",
-                                        "upper": "$HART_COUNT"
+                                        "upper": "${HART_COUNT}"
                                     }
                                 ],
-                                "stride": "$PAGE_SIZE"
+                                "stride": "${PAGE_SIZE}"
                             }
                         ]
                     }
@@ -43,10 +43,10 @@
                                 "ranges": [
                                     {
                                         "lower": "0",
-                                        "upper": "$HART_COUNT"
+                                        "upper": "${HART_COUNT}"
                                     }
                                 ],
-                                "stride": "$PAGE_SIZE"
+                                "stride": "${PAGE_SIZE}"
                             }
                         ]
                     }
@@ -54,8 +54,8 @@
             }
         },
         "supervisor_files": {
-            "offset": "$SUPERVISOR_FILES_BASE",
-            "size": "$HART_COUNT * $PAGE_SIZE",
+            "offset": "${SUPERVISOR_FILES_BASE}",
+            "size": "${HART_COUNT} * ${PAGE_SIZE}",
             "default": {
                 "register": {
                     "class": "memory_mapped"
@@ -72,10 +72,10 @@
                                 "ranges": [
                                     {
                                         "lower": "0",
-                                        "upper": "$HART_COUNT"
+                                        "upper": "${HART_COUNT}"
                                     }
                                 ],
-                                "stride": "$PAGE_SIZE"
+                                "stride": "${PAGE_SIZE}"
                             }
                         ]
                     }
@@ -90,10 +90,10 @@
                                 "ranges": [
                                     {
                                         "lower": "0",
-                                        "upper": "$HART_COUNT"
+                                        "upper": "${HART_COUNT}"
                                     }
                                 ],
-                                "stride": "$PAGE_SIZE"
+                                "stride": "${PAGE_SIZE}"
                             }
                         ]
                     }
@@ -105,7 +105,7 @@
         "page_size": {
             "stage": "compile",
             "class": "uint32",
-            "value": "$PAGE_SIZE"
+            "value": "${PAGE_SIZE}"
         }
     }
 }

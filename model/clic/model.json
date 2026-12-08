@@ -83,7 +83,7 @@
                                 "ranges": [
                                     {
                                         "lower": "0",
-                                        "upper": "$INTERRUPT_INPUTS - 1"
+                                        "upper": "${INTERRUPT_INPUTS} - 1"
                                     }
                                 ],
                                 "stride": "4"
@@ -149,7 +149,7 @@
         "interrupt_inputs": {
             "stage": "compile",
             "class": "uint32",
-            "value": "$INTERRUPT_INPUTS"
+            "value": "${INTERRUPT_INPUTS}"
         }
     }
 }
