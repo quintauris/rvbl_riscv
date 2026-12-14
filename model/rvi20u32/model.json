@@ -5,7 +5,7 @@
     "description": {
         "content": "Models a RISC-V RVI20U32 CPU plus M-Mode CSRs."
     },
-    "word_size": 32,
+    "register_size": 32,
     "declarations": {
         "privileged": {
             "import": "riscv/model/privileged/model.json"
