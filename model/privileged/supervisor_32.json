@@ -65,11 +65,17 @@
         },
         "stimecmp": {
             "width": 32,
-            "offset": "0x14D"
+            "offset": "0x14D",
+            "fields": {
+                "timecmp": {}
+            }
         },
         "stimecmph": {
             "width": 32,
-            "offset": "0x15D"
+            "offset": "0x15D",
+            "fields": {
+                "timecmph": {}
+            }
         }
     }
 }

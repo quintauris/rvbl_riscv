@@ -99,8 +99,12 @@ rvbl_result_t rvbl_interrupt_hart_current_initialize_traps(
     );
 
     if (supervisor_extension_enabled) {
-        RVBL_REGISTER_WRITE(riscv_hart, privileged, &rvbl_riscv_hart_instance_0, mideleg, 0);
-        RVBL_REGISTER_WRITE(riscv_hart, privileged_32, &rvbl_riscv_hart_instance_0, medeleg, 0);
+        RVBL_REGISTER_FIELD_WRITE(
+            riscv_hart, privileged, &rvbl_riscv_hart_instance_0, mideleg, ideleg, 0
+        );
+        RVBL_REGISTER_FIELD_WRITE(
+            riscv_hart, privileged_32, &rvbl_riscv_hart_instance_0, medeleg, edeleg, 0
+        );
 
 #if defined(RVBL_CONFIGURATION_HAS_MODE_SUPERVISOR)
         RVBL_REGISTER_FIELD_WRITE(
@@ -207,9 +211,9 @@ rvbl_interrupt_hart_current_set_delegation(rvbl_uword_t interrupt_code, const rv
             interrupt_code &= ~mask;
 
             if (delegate) {
-                delegation |= (1 << interrupt_code);
+                delegation.w |= (1 << interrupt_code);
             } else {
-                delegation &= ~(1 << interrupt_code);
+                delegation.w &= ~(1 << interrupt_code);
             }
 
             RVBL_REGISTER_WRITE(
@@ -220,9 +224,9 @@ rvbl_interrupt_hart_current_set_delegation(rvbl_uword_t interrupt_code, const rv
                 RVBL_REGISTER_READ(riscv_hart, privileged_32, &rvbl_riscv_hart_instance_0, medeleg);
 
             if (delegate) {
-                delegation |= (1 << interrupt_code);
+                delegation.w |= (1 << interrupt_code);
             } else {
-                delegation &= ~(1 << interrupt_code);
+                delegation.w &= ~(1 << interrupt_code);
             }
 
             RVBL_REGISTER_WRITE(

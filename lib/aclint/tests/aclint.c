@@ -21,7 +21,7 @@ void machine_timer_handler(volatile rvbl_interrupt_hart_context *context)
     rvbl_aclint_set_compare(
         &rvbl_aclint_instance_aclint_default,
         0,
-        RVBL_REGISTER_READ(aclint, mtimer_time, &rvbl_aclint_instance_aclint_default, mtime) +
+        RVBL_REGISTER_READ(aclint, mtimer_time, &rvbl_aclint_instance_aclint_default, mtime).w +
             RVBL_CONFIGURATION_MTIME_FREQUENCY
     );
 }
@@ -49,7 +49,7 @@ int main(void)
     rvbl_aclint_set_compare(
         &rvbl_aclint_instance_aclint_default,
         0,
-        RVBL_REGISTER_READ(aclint, mtimer_time, &rvbl_aclint_instance_aclint_default, mtime) +
+        RVBL_REGISTER_READ(aclint, mtimer_time, &rvbl_aclint_instance_aclint_default, mtime).w +
             RVBL_CONFIGURATION_MTIME_FREQUENCY
     );
     count = 0;

@@ -96,10 +96,7 @@
                     "offset": "0x1BC0",
                     "width": 32,
                     "fields": {
-                        "low_base_ppn": {
-                            "position": 0,
-                            "length": 32
-                        }
+                        "low_base_ppn": {}
                     }
                 },
                 "mmsiaddrcfgh": {
@@ -136,10 +133,7 @@
                     "offset": "0x1BC8",
                     "width": 32,
                     "fields": {
-                        "low_base_ppn": {
-                            "position": 0,
-                            "length": 32
-                        }
+                        "low_base_ppn": {}
                     }
                 },
                 "smsiaddrcfgh": {
@@ -171,11 +165,17 @@
                                 ]
                             }
                         ]
+                    },
+                    "fields": {
+                        "setip": {}
                     }
                 },
                 "setipnum": {
                     "offset": "0x1CDC",
-                    "width": 32
+                    "width": 32,
+                    "fields": {
+                        "setipnum": {}
+                    }
                 },
                 "in_clrip": {
                     "offset": "0x1D00",
@@ -192,11 +192,17 @@
                                 ]
                             }
                         ]
+                    },
+                    "fields": {
+                        "in_clrip": {}
                     }
                 },
                 "clripnum": {
                     "offset": "0x1DDC",
-                    "width": 32
+                    "width": 32,
+                    "fields": {
+                        "clripnum": {}
+                    }
                 },
                 "setie": {
                     "offset": "0x1E00",
@@ -213,11 +219,17 @@
                                 ]
                             }
                         ]
+                    },
+                    "fields": {
+                        "setie": {}
                     }
                 },
                 "setienum": {
                     "offset": "0x1EDC",
-                    "width": 32
+                    "width": 32,
+                    "fields": {
+                        "setienum": {}
+                    }
                 },
                 "clrie": {
                     "offset": "0x1F00",
@@ -234,19 +246,31 @@
                                 ]
                             }
                         ]
+                    },
+                    "fields": {
+                        "clrie": {}
                     }
                 },
                 "clrienum": {
                     "offset": "0x1FDC",
-                    "width": 32
+                    "width": 32,
+                    "fields": {
+                        "clrienum": {}
+                    }
                 },
                 "setipnum_le": {
                     "offset": "0x2000",
-                    "width": 32
+                    "width": 32,
+                    "fields": {
+                        "setipnum_le": {}
+                    }
                 },
                 "setipnum_be": {
                     "offset": "0x2004",
-                    "width": 32
+                    "width": 32,
+                    "fields": {
+                        "setipnum_be": {}
+                    }
                 },
                 "genmsi": {
                     "offset": "0x3000",
@@ -319,6 +343,9 @@
                                 ]
                             }
                         ]
+                    },
+                    "fields": {
+                        "idelivery": {}
                     }
                 },
                 "iforce": {
@@ -337,6 +364,9 @@
                                 ]
                             }
                         ]
+                    },
+                    "fields": {
+                        "iforce": {}
                     }
                 },
                 "ithreshold": {
@@ -355,6 +385,9 @@
                                 ]
                             }
                         ]
+                    },
+                    "fields": {
+                        "ithreshold": {}
                     }
                 },
                 "topi": {
@@ -373,6 +406,9 @@
                                 ]
                             }
                         ]
+                    },
+                    "fields": {
+                        "topi": {}
                     }
                 },
                 "claimi": {
@@ -391,6 +427,9 @@
                                 ]
                             }
                         ]
+                    },
+                    "fields": {
+                        "claimi": {}
                     }
                 }
             }

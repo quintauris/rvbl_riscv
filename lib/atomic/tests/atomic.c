@@ -13,9 +13,9 @@ rvbl_bool_t is_bus_atomic_compatible(void)
     const rvbl_uint32_t PRORIETARY_SINGLECORE_RHX = 0x80000402;
     const rvbl_uint32_t ARCV_RHX_1_0 = 0x00020100;
 
-    if ((RVBL_REGISTER_READ(riscv_hart, privileged, &rvbl_riscv_hart_instance_0, marchid) ==
+    if ((RVBL_REGISTER_READ(riscv_hart, privileged, &rvbl_riscv_hart_instance_0, marchid).w ==
          PRORIETARY_SINGLECORE_RHX) &&
-        (RVBL_REGISTER_READ(riscv_hart, privileged, &rvbl_riscv_hart_instance_0, mimpid) ==
+        (RVBL_REGISTER_READ(riscv_hart, privileged, &rvbl_riscv_hart_instance_0, mimpid).w ==
          ARCV_RHX_1_0)) {
         return rvbl_false;
     } else {

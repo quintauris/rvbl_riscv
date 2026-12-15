@@ -17,7 +17,9 @@ rvbl_result_t rvbl_aclint_set_compare(
 )
 {
     if ((hart <= RVBL_ACLINT_MAX_HART_ID) && (hart < instance->hart_count_parameter)) {
-        RVBL_INDEXED_REGISTER_WRITE(aclint, mtimer_compare, instance, mtimecmp, hart, time);
+        RVBL_INDEXED_REGISTER_FIELD_WRITE(
+            aclint, mtimer_compare, instance, mtimecmp, hart, timecmp, time
+        );
 
         return rvbl_result_success;
     } else {
@@ -32,7 +34,7 @@ rvbl_result_t rvbl_aclint_get_compare(
 )
 {
     if ((hart <= RVBL_ACLINT_MAX_HART_ID) && (hart < instance->hart_count_parameter)) {
-        *time = RVBL_INDEXED_REGISTER_READ(aclint, mtimer_compare, instance, mtimecmp, hart);
+        *time = RVBL_INDEXED_REGISTER_READ(aclint, mtimer_compare, instance, mtimecmp, hart).w;
 
         return rvbl_result_success;
     } else {
@@ -47,8 +49,8 @@ rvbl_result_t rvbl_aclint_machine_set_pending(
 )
 {
     if ((hart <= RVBL_ACLINT_MAX_HART_ID) && (hart < instance->hart_count_parameter)) {
-        RVBL_INDEXED_REGISTER_WRITE(
-            aclint, machine_interrupt, instance, msip, hart, pending ? 1 : 0
+        RVBL_INDEXED_REGISTER_FIELD_WRITE(
+            aclint, machine_interrupt, instance, msip, hart, sip, pending ? 1 : 0
         );
 
         return rvbl_result_success;
@@ -64,8 +66,8 @@ rvbl_result_t rvbl_aclint_supervisor_pending(
 )
 {
     if ((hart <= RVBL_ACLINT_MAX_HART_ID) && (hart < instance->hart_count_parameter)) {
-        RVBL_INDEXED_REGISTER_WRITE(
-            aclint, supervisor_interrupt, instance, setssip, hart, pending ? 1 : 0
+        RVBL_INDEXED_REGISTER_FIELD_WRITE(
+            aclint, supervisor_interrupt, instance, setssip, hart, setssip, pending ? 1 : 0
         );
 
         return rvbl_result_success;

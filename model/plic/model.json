@@ -17,7 +17,10 @@
             "registers": {
                 "reserved": {
                     "offset": "0x0",
-                    "width": 32
+                    "width": 32,
+                    "fields": {
+                        "reserved": {}
+                    }
                 },
                 "priority": {
                     "offset": "0x0",
@@ -34,6 +37,9 @@
                                 ]
                             }
                         ]
+                    },
+                    "fields": {
+                        "priority": {}
                     }
                 },
                 "pending": {
@@ -51,6 +57,9 @@
                                 ]
                             }
                         ]
+                    },
+                    "fields": {
+                        "pending": {}
                     }
                 },
                 "enable": {
@@ -68,6 +77,9 @@
                                 ]
                             }
                         ]
+                    },
+                    "fields": {
+                        "enable": {}
                     }
                 },
                 "threshold": {
@@ -86,6 +98,9 @@
                                 "stride": "4K"
                             }
                         ]
+                    },
+                    "fields": {
+                        "threshold": {}
                     }
                 },
                 "claim_complete": {
@@ -104,6 +119,9 @@
                                 "stride": "4K"
                             }
                         ]
+                    },
+                    "fields": {
+                        "claim_complete": {}
                     }
                 }
             }

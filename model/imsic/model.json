@@ -31,6 +31,9 @@
                                 "stride": "${PAGE_SIZE}"
                             }
                         ]
+                    },
+                    "fields": {
+                        "seteipnum_le": {}
                     }
                 },
                 "mseteipnum_be": {
@@ -49,6 +52,9 @@
                                 "stride": "${PAGE_SIZE}"
                             }
                         ]
+                    },
+                    "fields": {
+                        "seteipnum_be": {}
                     }
                 }
             }
@@ -78,6 +84,9 @@
                                 "stride": "${PAGE_SIZE}"
                             }
                         ]
+                    },
+                    "fields": {
+                        "seteipnum_le": {}
                     }
                 },
                 "sseteipnum_be": {
@@ -96,6 +105,9 @@
                                 "stride": "${PAGE_SIZE}"
                             }
                         ]
+                    },
+                    "fields": {
+                        "seteipnum_be": {}
                     }
                 }
             }

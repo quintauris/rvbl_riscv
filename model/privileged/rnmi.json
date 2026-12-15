@@ -15,11 +15,17 @@
     "registers": {
         "mnscratch": {
             "offset": "0x740",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "nscratch": {}
+            }
         },
         "mnepc": {
             "offset": "0x741",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "nepc": {}
+            }
         },
         "mncause": {
             "offset": "0x742",

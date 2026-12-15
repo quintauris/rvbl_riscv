@@ -118,35 +118,59 @@
         },
         "mcycle": {
             "width": 32,
-            "offset": "0xB00"
+            "offset": "0xB00",
+            "fields": {
+                "cycle": {}
+            }
         },
         "mcycleh": {
             "width": 32,
-            "offset": "0xB80"
+            "offset": "0xB80",
+            "fields": {
+                "cycleh": {}
+            }
         },
         "minstret": {
             "width": 32,
-            "offset": "0xB02"
+            "offset": "0xB02",
+            "fields": {
+                "instret": {}
+            }
         },
         "minstreth": {
             "width": 32,
-            "offset": "0xB82"
+            "offset": "0xB82",
+            "fields": {
+                "instreth": {}
+            }
         },
         "mhpmcounter3": {
             "width": 32,
-            "offset": "0xB03"
+            "offset": "0xB03",
+            "fields": {
+                "hpmcounter3": {}
+            }
         },
         "mhpmcounter3h": {
             "width": 32,
-            "offset": "0xB83"
+            "offset": "0xB83",
+            "fields": {
+                "hpmcounter3h": {}
+            }
         },
         "mhpmcounter4": {
             "width": 32,
-            "offset": "0xB04"
+            "offset": "0xB04",
+            "fields": {
+                "hpmcounter4": {}
+            }
         },
         "mhpmcounter4h": {
             "width": 32,
-            "offset": "0xB84"
+            "offset": "0xB84",
+            "fields": {
+                "hpmcounter4h": {}
+            }
         },
         "menvcfg": {
             "offset": "0x30A",
@@ -234,331 +258,577 @@
         },
         "medeleg": {
             "offset": "0x302",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "edeleg": {}
+            }
         },
         "medelegh": {
             "offset": "0x312",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "edelegh": {}
+            }
         },
         "pmpcfg0": {
             "offset": "0x3A0",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpcfg0": {}
+            }
         },
         "pmpcfg1": {
             "offset": "0x3A1",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpcfg1": {}
+            }
         },
         "pmpcfg2": {
             "offset": "0x3A2",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpcfg2": {}
+            }
         },
         "pmpcfg3": {
             "offset": "0x3A3",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpcfg3": {}
+            }
         },
         "pmpcfg4": {
             "offset": "0x3A4",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpcfg4": {}
+            }
         },
         "pmpcfg5": {
             "offset": "0x3A5",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpcfg5": {}
+            }
         },
         "pmpcfg6": {
             "offset": "0x3A6",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpcfg6": {}
+            }
         },
         "pmpcfg7": {
             "offset": "0x3A7",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpcfg7": {}
+            }
         },
         "pmpcfg8": {
             "offset": "0x3A8",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpcfg8": {}
+            }
         },
         "pmpcfg9": {
             "offset": "0x3A9",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpcfg9": {}
+            }
         },
         "pmpcfg10": {
             "offset": "0x3AA",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpcfg10": {}
+            }
         },
         "pmpcfg11": {
             "offset": "0x3AB",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpcfg11": {}
+            }
         },
         "pmpcfg12": {
             "offset": "0x3AC",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpcfg12": {}
+            }
         },
         "pmpcfg13": {
             "offset": "0x3AD",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpcfg13": {}
+            }
         },
         "pmpcfg14": {
             "offset": "0x3AE",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpcfg14": {}
+            }
         },
         "pmpcfg15": {
             "offset": "0x3AF",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpcfg15": {}
+            }
         },
         "pmpaddr0": {
             "offset": "0x3B0",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr0": {}
+            }
         },
         "pmpaddr1": {
             "offset": "0x3B1",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr1": {}
+            }
         },
         "pmpaddr2": {
             "offset": "0x3B2",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr2": {}
+            }
         },
         "pmpaddr3": {
             "offset": "0x3B3",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr3": {}
+            }
         },
         "pmpaddr4": {
             "offset": "0x3B4",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr4": {}
+            }
         },
         "pmpaddr5": {
             "offset": "0x3B5",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr5": {}
+            }
         },
         "pmpaddr6": {
             "offset": "0x3B6",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr6": {}
+            }
         },
         "pmpaddr7": {
             "offset": "0x3B7",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr7": {}
+            }
         },
         "pmpaddr8": {
             "offset": "0x3B8",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr8": {}
+            }
         },
         "pmpaddr9": {
             "offset": "0x3B9",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr9": {}
+            }
         },
         "pmpaddr10": {
             "offset": "0x3BA",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr10": {}
+            }
         },
         "pmpaddr11": {
             "offset": "0x3BB",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr11": {}
+            }
         },
         "pmpaddr12": {
             "offset": "0x3BC",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr12": {}
+            }
         },
         "pmpaddr13": {
             "offset": "0x3BD",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr13": {}
+            }
         },
         "pmpaddr14": {
             "offset": "0x3BE",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr14": {}
+            }
         },
         "pmpaddr15": {
             "offset": "0x3BF",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr15": {}
+            }
         },
         "pmpaddr16": {
             "offset": "0x3C0",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr16": {}
+            }
         },
         "pmpaddr17": {
             "offset": "0x3C1",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr17": {}
+            }
         },
         "pmpaddr18": {
             "offset": "0x3C2",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr18": {}
+            }
         },
         "pmpaddr19": {
             "offset": "0x3C3",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr19": {}
+            }
         },
         "pmpaddr20": {
             "offset": "0x3C4",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr20": {}
+            }
         },
         "pmpaddr21": {
             "offset": "0x3C5",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr21": {}
+            }
         },
         "pmpaddr22": {
             "offset": "0x3C6",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr22": {}
+            }
         },
         "pmpaddr23": {
             "offset": "0x3C7",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr23": {}
+            }
         },
         "pmpaddr24": {
             "offset": "0x3C8",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr24": {}
+            }
         },
         "pmpaddr25": {
             "offset": "0x3C9",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr25": {}
+            }
         },
         "pmpaddr26": {
             "offset": "0x3CA",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr26": {}
+            }
         },
         "pmpaddr27": {
             "offset": "0x3CB",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr27": {}
+            }
         },
         "pmpaddr28": {
             "offset": "0x3CC",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr28": {}
+            }
         },
         "pmpaddr29": {
             "offset": "0x3CD",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr29": {}
+            }
         },
         "pmpaddr30": {
             "offset": "0x3CE",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr30": {}
+            }
         },
         "pmpaddr31": {
             "offset": "0x3CF",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr31": {}
+            }
         },
         "pmpaddr32": {
             "offset": "0x3D0",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr32": {}
+            }
         },
         "pmpaddr33": {
             "offset": "0x3D1",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr33": {}
+            }
         },
         "pmpaddr34": {
             "offset": "0x3D2",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr34": {}
+            }
         },
         "pmpaddr35": {
             "offset": "0x3D3",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr35": {}
+            }
         },
         "pmpaddr36": {
             "offset": "0x3D4",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr36": {}
+            }
         },
         "pmpaddr37": {
             "offset": "0x3D5",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr37": {}
+            }
         },
         "pmpaddr38": {
             "offset": "0x3D6",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr38": {}
+            }
         },
         "pmpaddr39": {
             "offset": "0x3D7",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr39": {}
+            }
         },
         "pmpaddr40": {
             "offset": "0x3D8",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr40": {}
+            }
         },
         "pmpaddr41": {
             "offset": "0x3D9",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr41": {}
+            }
         },
         "pmpaddr42": {
             "offset": "0x3DA",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr42": {}
+            }
         },
         "pmpaddr43": {
             "offset": "0x3DB",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr43": {}
+            }
         },
         "pmpaddr44": {
             "offset": "0x3DC",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr44": {}
+            }
         },
         "pmpaddr45": {
             "offset": "0x3DD",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr45": {}
+            }
         },
         "pmpaddr46": {
             "offset": "0x3DE",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr46": {}
+            }
         },
         "pmpaddr47": {
             "offset": "0x3DF",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr47": {}
+            }
         },
         "pmpaddr48": {
             "offset": "0x3E0",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr48": {}
+            }
         },
         "pmpaddr49": {
             "offset": "0x3E1",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr49": {}
+            }
         },
         "pmpaddr50": {
             "offset": "0x3E2",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr50": {}
+            }
         },
         "pmpaddr51": {
             "offset": "0x3E3",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr51": {}
+            }
         },
         "pmpaddr52": {
             "offset": "0x3E4",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr52": {}
+            }
         },
         "pmpaddr53": {
             "offset": "0x3E5",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr53": {}
+            }
         },
         "pmpaddr54": {
             "offset": "0x3E6",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr54": {}
+            }
         },
         "pmpaddr55": {
             "offset": "0x3E7",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr55": {}
+            }
         },
         "pmpaddr56": {
             "offset": "0x3E8",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr56": {}
+            }
         },
         "pmpaddr57": {
             "offset": "0x3E9",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr57": {}
+            }
         },
         "pmpaddr58": {
             "offset": "0x3EA",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr58": {}
+            }
         },
         "pmpaddr59": {
             "offset": "0x3EB",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr59": {}
+            }
         },
         "pmpaddr60": {
             "offset": "0x3EC",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr60": {}
+            }
         },
         "pmpaddr61": {
             "offset": "0x3ED",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr61": {}
+            }
         },
         "pmpaddr62": {
             "offset": "0x3EE",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr62": {}
+            }
         },
         "pmpaddr63": {
             "offset": "0x3EF",
-            "width": 32
+            "width": 32,
+            "fields": {
+                "pmpaddr63": {}
+            }
         }
     }
 }

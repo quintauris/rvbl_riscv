@@ -16,7 +16,10 @@
             },
             "registers": {
                 "mtvt": {
-                    "offset": "0x307"
+                    "offset": "0x307",
+                    "fields": {
+                        "tvt": {}
+                    }
                 }
             }
         },

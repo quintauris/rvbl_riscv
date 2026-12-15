@@ -95,13 +95,22 @@
             }
         },
         "marchid": {
-            "offset": "0xF12"
+            "offset": "0xF12",
+            "fields": {
+                "archid": {}
+            }
         },
         "mimpid": {
-            "offset": "0xF13"
+            "offset": "0xF13",
+            "fields": {
+                "impid": {}
+            }
         },
         "mhartid": {
-            "offset": "0xF14"
+            "offset": "0xF14",
+            "fields": {
+                "hartid": {}
+            }
         },
         "mtvec": {
             "offset": "0x305",
@@ -124,7 +133,10 @@
             }
         },
         "mideleg": {
-            "offset": "0x303"
+            "offset": "0x303",
+            "fields": {
+                "ideleg": {}
+            }
         },
         "mip": {
             "offset": "0x344",
@@ -241,10 +253,16 @@
             }
         },
         "mscratch": {
-            "offset": "0x340"
+            "offset": "0x340",
+            "fields": {
+                "scratch": {}
+            }
         },
         "mepc": {
-            "offset": "0x341"
+            "offset": "0x341",
+            "fields": {
+                "epc": {}
+            }
         },
         "mcause": {
             "offset": "0x342",
@@ -339,10 +357,16 @@
             }
         },
         "mtval": {
-            "offset": "0x343"
+            "offset": "0x343",
+            "fields": {
+                "tval": {}
+            }
         },
         "mconfigptr": {
-            "offset": "0xF15"
+            "offset": "0xF15",
+            "fields": {
+                "configptr": {}
+            }
         }
     }
 }
