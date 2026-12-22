@@ -4,43 +4,43 @@
  * https://www.apache.org/licenses/LICENSE-2.0
  */
 
-#include "rvbl/atomic/rvbl_atomic.h"
-#include "rvbl/boot/rvbl_extension.h"
-#include "rvbl/machine/rvbl_configuration.h"
-#include "rvbl/machine/rvbl_machine.h"
-#include "rvbl/test/rvbl_test.h"
+#include "csbl/atomic/csbl_atomic.h"
+#include "csbl/boot/csbl_extension.h"
+#include "csbl/machine/csbl_configuration.h"
+#include "csbl/machine/csbl_machine.h"
+#include "csbl/test/csbl_test.h"
 
-const rvbl_uword_t iterations = 256;
-volatile rvbl_word_t completion_count = 0;
-volatile rvbl_word_t counter = 0;
-volatile rvbl_bool_t ready = rvbl_false;
+const csbl_uword_t iterations = 256;
+volatile csbl_word_t completion_count = 0;
+volatile csbl_word_t counter = 0;
+volatile csbl_bool_t ready = csbl_false;
 extern void hang(void);
 
 int main(void)
 {
-    if (RVBL_REGISTER_READ(riscv_hart, privileged, &rvbl_riscv_hart_instance_0, mhartid).w == 0) {
-        rvbl_test_initialize();
-        ready = rvbl_true;
+    if (CSBL_REGISTER_READ(riscv_hart, privileged, &csbl_riscv_hart_instance_0, mhartid).w == 0) {
+        csbl_test_initialize();
+        ready = csbl_true;
     } else {
         while (!ready) {
         }
     }
 
-    if ((RVBL_CONFIGURATION_HART_COUNT > 1) &&
-        rvbl_extension_present(rvbl_riscv_hart_privileged_misa_extensions_values_Atomic)) {
+    if ((CSBL_CONFIGURATION_HART_COUNT > 1) &&
+        csbl_extension_present(csbl_riscv_hart_privileged_misa_extensions_values_Atomic)) {
 #if !defined(__IAR_SYSTEMS_ICC__)
-        if (RVBL_REGISTER_READ(riscv_hart, privileged, &rvbl_riscv_hart_instance_0, mhartid).w ==
+        if (CSBL_REGISTER_READ(riscv_hart, privileged, &csbl_riscv_hart_instance_0, mhartid).w ==
             0) {
-            while (completion_count < (((rvbl_word_t)RVBL_CONFIGURATION_HART_COUNT) - 1)) {
+            while (completion_count < (((csbl_word_t)CSBL_CONFIGURATION_HART_COUNT) - 1)) {
             }
 
-            ASSERT_EQ(counter, iterations * (RVBL_CONFIGURATION_HART_COUNT - 1));
+            ASSERT_EQ(counter, iterations * (CSBL_CONFIGURATION_HART_COUNT - 1));
         } else {
-            for (rvbl_uword_t i = 0; i < iterations; ++i) {
-                rvbl_atomic_fetch_add(&counter, 1);
+            for (csbl_uword_t i = 0; i < iterations; ++i) {
+                csbl_atomic_fetch_add(&counter, 1);
             }
-            rvbl_atomic_fetch_add(&completion_count, 1);
-            rvbl_hang();
+            csbl_atomic_fetch_add(&completion_count, 1);
+            csbl_hang();
         }
         PASS();
 #else

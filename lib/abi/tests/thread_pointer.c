@@ -4,22 +4,22 @@
  * https://www.apache.org/licenses/LICENSE-2.0
  */
 
-#include "rvbl/abi/rvbl_abi.h"
-#include "rvbl/test/rvbl_test.h"
+#include "csbl/abi/csbl_abi.h"
+#include "csbl/test/csbl_test.h"
 
 int main(void)
 {
-    rvbl_hart_hang_if_not(0);
-    rvbl_test_initialize();
+    csbl_hart_hang_if_not(0);
+    csbl_test_initialize();
 
-    rvbl_thread_pointer_register_write(NULL);
-    ASSERT_EQ(rvbl_thread_pointer_register_read(), NULL);
+    csbl_thread_pointer_register_write(NULL);
+    ASSERT_EQ(csbl_thread_pointer_register_read(), NULL);
 
-    rvbl_thread_pointer_register_write((rvbl_pointer_t)0xDEADFACE);
-    ASSERT_EQ(rvbl_thread_pointer_register_read(), (rvbl_pointer_t)0xDEADFACE);
+    csbl_thread_pointer_register_write((csbl_pointer_t)0xDEADFACE);
+    ASSERT_EQ(csbl_thread_pointer_register_read(), (csbl_pointer_t)0xDEADFACE);
 
-    rvbl_thread_pointer_register_write((rvbl_pointer_t)0xFFFFFFFF);
-    ASSERT_EQ(rvbl_thread_pointer_register_read(), (rvbl_pointer_t)0xFFFFFFFF);
+    csbl_thread_pointer_register_write((csbl_pointer_t)0xFFFFFFFF);
+    ASSERT_EQ(csbl_thread_pointer_register_read(), (csbl_pointer_t)0xFFFFFFFF);
 
     PASS();
 

@@ -9,12 +9,12 @@ project(riscv_doc)
 
 include(../../core/cmake/support.cmake)
 
-rvbl_layer_documentation(
+csbl_layer_documentation(
   SOURCE_DIR
   ${CMAKE_CURRENT_SOURCE_DIR}
   TARGET_DIR
   ${CMAKE_CURRENT_SOURCE_DIR}/html
-  RVBL_ROOT
+  CSBL_ROOT
   ${CMAKE_CURRENT_SOURCE_DIR}/../..
   PERIPHERAL_MODELS
   ${CMAKE_CURRENT_SOURCE_DIR}/../model/aclint/model.json

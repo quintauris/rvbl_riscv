@@ -4,11 +4,11 @@
  * https://www.apache.org/licenses/LICENSE-2.0
  */
 
-#include "rvbl/abi/rvbl_abi.h"
-#include "rvbl/hardware/rvbl_hardware.h"
-#include "rvbl/machine/rvbl_machine.h"
-#include "rvbl/test/rvbl_test.h"
-#include "rvbl/type/rvbl_types.h"
+#include "csbl/abi/csbl_abi.h"
+#include "csbl/hardware/csbl_hardware.h"
+#include "csbl/machine/csbl_machine.h"
+#include "csbl/test/csbl_test.h"
+#include "csbl/type/csbl_types.h"
 
 __attribute__((naked)) void global_interrupt_handler(void)
 {
@@ -25,25 +25,25 @@ __attribute__((naked)) void global_interrupt_handler(void)
 
 int main(void)
 {
-    rvbl_hart_hang_if_not(0);
-    rvbl_test_initialize();
-    RVBL_REGISTER_FIELD_WRITE(
+    csbl_hart_hang_if_not(0);
+    csbl_test_initialize();
+    CSBL_REGISTER_FIELD_WRITE(
         riscv_hart,
         privileged,
-        &rvbl_riscv_hart_instance_0,
+        &csbl_riscv_hart_instance_0,
         mtvec,
         mode,
-        rvbl_riscv_hart_privileged_mtvec_mode_values_Direct
+        csbl_riscv_hart_privileged_mtvec_mode_values_Direct
     );
-    RVBL_REGISTER_FIELD_WRITE(
+    CSBL_REGISTER_FIELD_WRITE(
         riscv_hart,
         privileged,
-        &rvbl_riscv_hart_instance_0,
+        &csbl_riscv_hart_instance_0,
         mtvec,
         base,
-        ((rvbl_uword_t)&global_interrupt_handler) >> 2
+        ((csbl_uword_t)&global_interrupt_handler) >> 2
     );
-    ASSERT_EQ(rvbl_system_call_3(23, 1, 2, 3), 29);
+    ASSERT_EQ(csbl_system_call_3(23, 1, 2, 3), 29);
     PASS();
 
     return 0;

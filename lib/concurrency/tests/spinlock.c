@@ -4,57 +4,57 @@
  * https://www.apache.org/licenses/LICENSE-2.0
  */
 
-#include "rvbl/atomic/rvbl_atomic.h"
-#include "rvbl/boot/rvbl_extension.h"
-#include "rvbl/concurrency/rvbl_spinlock.h"
-#include "rvbl/machine/rvbl_configuration.h"
-#include "rvbl/test/rvbl_test.h"
+#include "csbl/atomic/csbl_atomic.h"
+#include "csbl/boot/csbl_extension.h"
+#include "csbl/concurrency/csbl_spinlock.h"
+#include "csbl/machine/csbl_configuration.h"
+#include "csbl/test/csbl_test.h"
 
-rvbl_concurrency_spinlock lock = RVBL_CONCURRENCY_SPINLOCK_INITIALIZER;
-rvbl_concurrency_spinlock log_lock = RVBL_CONCURRENCY_SPINLOCK_INITIALIZER;
-const rvbl_uword_t iterations = 1024, workers = RVBL_CONFIGURATION_HART_COUNT - 1;
-volatile rvbl_word_t finished_count = 0, success_count = 0, error_count = 0;
-volatile rvbl_word_t counter = 0;
-volatile rvbl_bool_t ready = rvbl_false;
+csbl_concurrency_spinlock lock = CSBL_CONCURRENCY_SPINLOCK_INITIALIZER;
+csbl_concurrency_spinlock log_lock = CSBL_CONCURRENCY_SPINLOCK_INITIALIZER;
+const csbl_uword_t iterations = 1024, workers = CSBL_CONFIGURATION_HART_COUNT - 1;
+volatile csbl_word_t finished_count = 0, success_count = 0, error_count = 0;
+volatile csbl_word_t counter = 0;
+volatile csbl_bool_t ready = csbl_false;
 
 int main(void)
 {
-    if (RVBL_REGISTER_READ(riscv_hart, privileged, &rvbl_riscv_hart_instance_0, mhartid).w == 0) {
-        rvbl_test_initialize();
-        ready = rvbl_true;
+    if (CSBL_REGISTER_READ(riscv_hart, privileged, &csbl_riscv_hart_instance_0, mhartid).w == 0) {
+        csbl_test_initialize();
+        ready = csbl_true;
     } else {
         while (!ready) {
         }
     }
 
     if ((workers >= 1) &&
-        rvbl_extension_present(rvbl_riscv_hart_privileged_misa_extensions_values_Atomic)) {
+        csbl_extension_present(csbl_riscv_hart_privileged_misa_extensions_values_Atomic)) {
 #if !defined(__IAR_SYSTEMS_ICC__)
-        if (RVBL_REGISTER_READ(riscv_hart, privileged, &rvbl_riscv_hart_instance_0, mhartid).w ==
+        if (CSBL_REGISTER_READ(riscv_hart, privileged, &csbl_riscv_hart_instance_0, mhartid).w ==
             0) {
-            rvbl_word_t timeout = RVBL_CONFIGURATION_MTIME_FREQUENCY;
+            csbl_word_t timeout = CSBL_CONFIGURATION_MTIME_FREQUENCY;
 
-            while ((finished_count < ((rvbl_word_t)workers)) && (timeout != 0)) {
+            while ((finished_count < ((csbl_word_t)workers)) && (timeout != 0)) {
                 --timeout;
             }
 
-            rvbl_concurrency_spinlock_acquire(&lock);
+            csbl_concurrency_spinlock_acquire(&lock);
             ASSERT_EQ(success_count, workers);
             ASSERT_EQ(error_count, 0);
             ASSERT_EQ(counter, iterations * workers);
-            rvbl_concurrency_spinlock_release(&lock);
+            csbl_concurrency_spinlock_release(&lock);
         } else {
-            rvbl_concurrency_spinlock_acquire(&lock);
+            csbl_concurrency_spinlock_acquire(&lock);
 
-            for (rvbl_uword_t i = 0; i < iterations; ++i) {
+            for (csbl_uword_t i = 0; i < iterations; ++i) {
                 ++counter;
             }
 
-            rvbl_atomic_fetch_add(&success_count, 1);
-            rvbl_atomic_fetch_add(&finished_count, 1);
+            csbl_atomic_fetch_add(&success_count, 1);
+            csbl_atomic_fetch_add(&finished_count, 1);
 
-            rvbl_concurrency_spinlock_release(&lock);
-            rvbl_hang();
+            csbl_concurrency_spinlock_release(&lock);
+            csbl_hang();
         }
         PASS();
 #else

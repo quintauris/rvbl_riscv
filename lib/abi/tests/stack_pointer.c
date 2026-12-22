@@ -4,28 +4,28 @@
  * https://www.apache.org/licenses/LICENSE-2.0
  */
 
-#include "rvbl/abi/rvbl_abi.h"
-#include "rvbl/compiler/rvbl_compiler.h"
-#include "rvbl/test/rvbl_test.h"
-#include "rvbl/type/rvbl_types.h"
+#include "csbl/abi/csbl_abi.h"
+#include "csbl/compiler/csbl_compiler.h"
+#include "csbl/test/csbl_test.h"
+#include "csbl/type/csbl_types.h"
 
 int main(void)
 {
-    register const rvbl_pointer_t current = rvbl_stack_pointer_register_read();
+    register const csbl_pointer_t current = csbl_stack_pointer_register_read();
 
-    rvbl_hart_hang_if_not(0);
-    rvbl_test_initialize();
+    csbl_hart_hang_if_not(0);
+    csbl_test_initialize();
 
-    rvbl_stack_pointer_register_write(NULL);
-    ASSERT_EQ(rvbl_stack_pointer_register_read(), NULL);
+    csbl_stack_pointer_register_write(NULL);
+    ASSERT_EQ(csbl_stack_pointer_register_read(), NULL);
 
-    rvbl_stack_pointer_register_write((rvbl_pointer_t)0xDEADFACE);
-    ASSERT_EQ(rvbl_stack_pointer_register_read(), (rvbl_pointer_t)0xDEADFACE);
+    csbl_stack_pointer_register_write((csbl_pointer_t)0xDEADFACE);
+    ASSERT_EQ(csbl_stack_pointer_register_read(), (csbl_pointer_t)0xDEADFACE);
 
-    rvbl_stack_pointer_register_write((rvbl_pointer_t)0xFFFFFFFF);
-    ASSERT_EQ(rvbl_stack_pointer_register_read(), (rvbl_pointer_t)0xFFFFFFFF);
+    csbl_stack_pointer_register_write((csbl_pointer_t)0xFFFFFFFF);
+    ASSERT_EQ(csbl_stack_pointer_register_read(), (csbl_pointer_t)0xFFFFFFFF);
 
-    rvbl_stack_pointer_register_write(current);
+    csbl_stack_pointer_register_write(current);
 
     PASS();
 

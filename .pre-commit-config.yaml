@@ -36,13 +36,13 @@ repos:
     hooks:
     - id: fmt
       name: rustfmt
-      args: ['--verbose', '--manifest-path', 'tool/rvbl_model/Cargo.toml', '--', '--style-edition', '2024']
+      args: ['--verbose', '--manifest-path', 'tool/csbl_model/Cargo.toml', '--', '--style-edition', '2024']
     - id: fmt
       name: rustfmt
-      args: ['--verbose', '--manifest-path', 'tool/rvbl_generator_asciidoc/Cargo.toml', '--', '--style-edition', '2024']
+      args: ['--verbose', '--manifest-path', 'tool/csbl_generator_asciidoc/Cargo.toml', '--', '--style-edition', '2024']
     - id: fmt
       name: rustfmt
-      args: ['--verbose', '--manifest-path', 'tool/rvbl_generator_c/Cargo.toml', '--', '--style-edition', '2024']
+      args: ['--verbose', '--manifest-path', 'tool/csbl_generator_c/Cargo.toml', '--', '--style-edition', '2024']
     - id: fmt
       name: rustfmt
-      args: ['--verbose', '--manifest-path', 'tool/rvbl_generator_linker/Cargo.toml', '--', '--style-edition', '2024']
+      args: ['--verbose', '--manifest-path', 'tool/csbl_generator_linker/Cargo.toml', '--', '--style-edition', '2024']

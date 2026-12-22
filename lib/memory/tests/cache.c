@@ -4,27 +4,27 @@
  * https://www.apache.org/licenses/LICENSE-2.0
  */
 
-#include "rvbl/machine/rvbl_configuration.h"
-#include "rvbl/memory/rvbl_cache.h"
-#include "rvbl/test/rvbl_test.h"
-#include "rvbl/type/rvbl_types.h"
+#include "csbl/machine/csbl_configuration.h"
+#include "csbl/memory/csbl_cache.h"
+#include "csbl/test/csbl_test.h"
+#include "csbl/type/csbl_types.h"
 
 int main(void)
 {
-    rvbl_hart_hang_if_not(0);
-    rvbl_test_initialize();
+    csbl_hart_hang_if_not(0);
+    csbl_test_initialize();
 
-    if (RVBL_CONFIGURATION_CACHE_INSTRUCTIONS_SUPPORTED) {
+    if (CSBL_CONFIGURATION_CACHE_INSTRUCTIONS_SUPPORTED) {
 #if !defined(__IAR_SYSTEMS_ICC__)
-        rvbl_uword_t dummy = 0;
+        csbl_uword_t dummy = 0;
 
-        rvbl_memory_cache_clean(&dummy);
-        rvbl_memory_cache_flush(&dummy);
-        rvbl_memory_cache_invalidate(&dummy);
-        rvbl_memory_cache_zero(&dummy);
-        rvbl_memory_cache_prefetch_instruction((void *)main);
-        rvbl_memory_cache_prefetch_read(&dummy);
-        rvbl_memory_cache_prefetch_write(&dummy);
+        csbl_memory_cache_clean(&dummy);
+        csbl_memory_cache_flush(&dummy);
+        csbl_memory_cache_invalidate(&dummy);
+        csbl_memory_cache_zero(&dummy);
+        csbl_memory_cache_prefetch_instruction((void *)main);
+        csbl_memory_cache_prefetch_read(&dummy);
+        csbl_memory_cache_prefetch_write(&dummy);
         PASS();
 #else
         SKIP();

@@ -4,14 +4,14 @@
   https://www.apache.org/licenses/LICENSE-2.0
 ]]
 
-rvbl_static_library(
+csbl_static_library(
   NAME
   interrupt
   SOURCES
   "${CMAKE_CURRENT_LIST_DIR}/source/\
-rvbl_hart${rvbl_toolchain_specific_suffix}.s"
-  "${CMAKE_CURRENT_LIST_DIR}/source/rvbl_hart.c"
-  "${CMAKE_CURRENT_LIST_DIR}/include/rvbl/interrupt/rvbl_hart.h"
+csbl_hart${csbl_toolchain_specific_suffix}.s"
+  "${CMAKE_CURRENT_LIST_DIR}/source/csbl_hart.c"
+  "${CMAKE_CURRENT_LIST_DIR}/include/csbl/interrupt/csbl_hart.h"
   INCLUDES
   "${CMAKE_CURRENT_LIST_DIR}/include"
   LIBRARIES
@@ -19,7 +19,7 @@ rvbl_hart${rvbl_toolchain_specific_suffix}.s"
   machine
   alloc)
 
-rvbl_test(NAME machine_exception LIBRARIES interrupt)
-rvbl_test(NAME machine_interrupt LIBRARIES interrupt)
-rvbl_test(NAME supervisor_exception LIBRARIES interrupt)
-rvbl_test(NAME supervisor_interrupt LIBRARIES interrupt)
+csbl_test(NAME machine_exception LIBRARIES interrupt)
+csbl_test(NAME machine_interrupt LIBRARIES interrupt)
+csbl_test(NAME supervisor_exception LIBRARIES interrupt)
+csbl_test(NAME supervisor_interrupt LIBRARIES interrupt)
